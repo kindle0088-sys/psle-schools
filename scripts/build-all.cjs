@@ -200,6 +200,9 @@ if (VERIFY) {
   if (fs.existsSync(P('data/research/abcd2-reverse-v2.json'))) {
     offline.push(['反向校验 v2 报告', 'verify-abcd2-reverse-v2.cjs']);
   }
+  if (fs.existsSync(P('data/research/abcd2-reverse-v3.json'))) {
+    offline.push(['反向校验 v3 报告', 'verify-abcd2-reverse-v3.cjs']);
+  }
   offline.push(['单校报告 ×' + schoolReports.length, 'verify-all-school-reports.cjs']);
   offline.push(['校报 abcd2 口径', 'verify-abcd2-school-reports.cjs']);
 

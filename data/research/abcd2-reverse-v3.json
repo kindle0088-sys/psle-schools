@@ -1,0 +1,227 @@
+{
+  "_note": "abcd2-reverse-v3 专项研究数据。只放可回溯到 MOE SchoolFinder、学校官网、SEAB 文告、Wayback 存档或项目已核实数据层的事实；判断写在 data/plans/abcd2-reverse-v3.js。A = 官方/学校原文，B = 项目模型或存档。2026-12-01 核对。与 v2 最大差异：截图截图把 Outram 放回第 1、新增 Springfield 到末尾，同时移出 Junyuan / Hougang；Outram 已搬到 Seng Kang 的 Anchorvale 新校区。",
+  "checkedAt": "2026-12-01",
+  "cohort": {
+    "candidates2026": 40906,
+    "suitablePct2026": 98.5,
+    "candidates2024": 40894,
+    "deltaVs2024": 12,
+    "candidates2025": 37926,
+    "deltaVs2025": 3980,
+    "schoolsInS1Posting2026": 141,
+    "choiceWindow": "2026-11-24 11:30 至 2026-11-30 16:30（已关闭）",
+    "postingResults": "2026-12-18（暂定）",
+    "sourceGrade": "A",
+    "sourceId": "seab2026",
+    "interpretation": "2026 考生 40,906 人，与 2024 龙年 40,894 人几乎持平（+12），比 2025 多 3,980 人（+10.5%）。截至本报告日 2026-12-01，S1 填报窗口已于 11-30 16:30 关闭，放榜暂定 12-18；因此本报告用于提交后的复盘与放榜前风险预判，不能再改志愿。SEAB 仍建议 6 个志愿里放 2–3 个往年 COP 较宽松的学校。"
+  },
+  "capacity": {
+    "perSchoolVacanciesPublic": false,
+    "finding": "截至 2026-12-01，MOE/SEAB 的 2026 PSLE 文告、S1 Posting 页面、SchoolFinder 与六所学校官网均未公布逐校 S1 学额，也未公布这六所（及备选 Hougang / Junyuan）的 2027 入学扩招计划。SchoolFinder 只有学校类型、科目、CCA、DSA、ALP/LLP、地址与历年 COP，没有 intake/vacancy 字段。",
+    "cityAverageSec1PerSchool": 292,
+    "cityAverageBasis": "2025 学年 Sec 1 在册 41,144 人 ÷ 141 所参与 S1 的学校；这是全市均值，不是任何一所学校的学额。",
+    "sourceIds": ["moeS1", "moeHowPosting", "moeShortlist", "cohortPage"],
+    "sourceGrade": "A/B",
+    "starNote": "Springfield 2025 PG1 区间带 *（该低位段 posting 后仍有学额），PG3 没有星号；按 MOE 脚注只能说「PG1 低位段未招满」，不能读成「PG3 门槛会降」。Outram 2023 PG1 也曾带星号，同样不能外推到 PG3。",
+    "outramSpecial": "Outram 的 2024 年度栏在 Wayback 存档中明确写「no Secondary 1 students posted to the school in 2024」，即该年度无 S1 派位、不存在 COP；0–0 是页面占位，不是 0 分。现行 MOE 页面写明学校已迁至 48 Anchorvale Crescent（Seng Kang），旧生仍在 3 York Hill 就读至 2027 年毕业；2025 年度 PG3 9–17 是新校区恢复招生后的首个可核实区间。"
+  },
+  "schools": {
+    "Outram Secondary School": {
+      "familyRank": 1,
+      "code": "3215",
+      "address": "48 Anchorvale Crescent, S549936（新校区；旧 York Hill 校区旧生至 2027）",
+      "cop": [
+        { "year": 2023, "min": 9, "max": 22, "status": "ok", "sourceId": "copHistory", "grade": "B" },
+        { "year": 2024, "status": "no-s1", "sourceId": "copHistory", "grade": "B" },
+        { "year": 2025, "min": 9, "max": 17, "status": "ok", "sourceId": "moeOutram" }
+      ],
+      "subjectNote": "5/7 命中；缺 Computing（只有 Computer Applications，G1）与 Nutrition and Food Science。Higher Chinese、A-Maths、Science、D&T、Applied Subjects 都在；另有 Food & Consumer Education 与 Business Studies。",
+      "ccaNote": "MOE 当前页面 13 项，English Drama、Swimming 与 Design and Innovation 分别命中戏剧、游泳与科技类兴趣，是六校里 CCA 命中最多的一所（3/5）。DSA 九项含 Swimming、Entrepreneurship、Environmental Science。",
+      "programmeNote": "ALP Business & Entrepreneurship（Business and Enterprise）；LLP Sports & Outdoor Education（Sports For Life@Outram）。2026-11-14 14:30–16:30 实体开放日已结束。",
+      "expansionNote": "迁校不是扩招公告：新校区在 Anchorvale，2025 年度恢复 S1 招生；未见 2027 逐校学额或扩招计划。",
+      "openHouseNote": "2026-11-14 14:30–16:30 实体开放日（MOE 引述学校原文；第三方日历写 14:00 起，项目按学校原文记录），已结束。",
+      "snapshotDelta": "本地数据层地址已是 Anchorvale 新校区，与 2026-11-30 MOE 当前页一致；2023 / 2024 来自 Wayback 存档。",
+      "verdict": "迁到 Anchorvale 后通勤只要 19 分钟，CCA 命中 3/5，是六校里兴趣最贴的；但 2025 PG3 9–17，AL 18 比最后一名还差 1 分，2024 又整年没有 S1 派位，历史样本极短。放第 1 是「梦想彩票位」，同分 PR 还输公民，不能当作稳妥选择。"
+    },
+    "Compassvale Secondary School": {
+      "familyRank": 2,
+      "code": "3622",
+      "address": "51 Compassvale Crescent, S545083",
+      "cop": [
+        { "year": 2023, "min": 15, "max": 19, "status": "ok", "sourceId": "copHistory" },
+        { "year": 2024, "min": 14, "max": 18, "status": "ok", "sourceId": "moeCompassvale" },
+        { "year": 2025, "min": 14, "max": 18, "status": "ok", "sourceId": "moeCompassvale" }
+      ],
+      "subjectNote": "6/7 命中；Computing 只有 Computer Applications（G1），需向学校确认 G2/G3 是否开班。Nutrition and Food Science 明确列出。",
+      "ccaNote": "MOE 当前登记 18 项，Robotics 与 English Drama 均确认；2026 DSA 也有 Robotics 与 STEM – Aeronautics。两项核心兴趣（机器人 + 戏剧）同时命中，是六校里唯一做到的（Outram 命中三项但无机器人）。",
+      "programmeNote": "ALP ACES（Aeronautics, Coding, Engineering and Sustainability）；LLP Green Compass Programme。",
+      "expansionNote": "官网有学习空间更新与 2027 booklists，但不是扩招公告；未见 2027 S1 扩招计划或逐校学额。",
+      "openHouseNote": "2026-11-21 10:00–14:30 实体开放日（含学生导览、CCA 摊位、与校领导交流），已结束。",
+      "snapshotDelta": "本地快照与 2026-11-30 MOE 页面在 COP / 科目上一致。",
+      "verdict": "这份名单里真正的「现实首选」：21 分钟公交、6/7 科目、机器人 + 戏剧双命中，2024/2025 PG3 都稳定在 14–18。但 AL 18 正好压在区间上端，余量 0，PR 踩线风险不低。"
+    },
+    "North Vista Secondary School": {
+      "familyRank": 3,
+      "code": "3071",
+      "address": "11 Rivervale Link, S545081",
+      "cop": [
+        { "year": 2023, "min": 13, "max": 18, "status": "ok", "sourceId": "copHistory" },
+        { "year": 2024, "min": 10, "max": 17, "status": "ok", "sourceId": "moeNorthVista" },
+        { "year": 2025, "min": 11, "max": 18, "status": "ok", "sourceId": "moeNorthVista" }
+      ],
+      "subjectNote": "6/7 命中；有 Computer Applications 与 Elements of Business Skills，但没有 Computing（G2/G3）；Higher Chinese、A-Maths、Science、D&T、NFS 都在。",
+      "ccaNote": "MOE 与官网均为 18 项、一一对应：English Drama 与 Infocomm Technology (Media Production) 分别对应戏剧与「AI/科技」归类；没有 Robotics、Swimming 或 Cooking。2026 DSA 十项全在体育与表演艺术，STEM 零项。",
+      "programmeNote": "ALP Farm-to-Table（全体中一做水培、测 EC 值；中三信息社精选成员做 BioBloom 堆肥）；LLP 用摄影/手机短片呈现校训。2026 年为建校 70 周年。",
+      "expansionNote": "官网首页与公告页未见 2027 S1 扩招、增班或学额公告；70 周年是校庆，不是扩容。",
+      "openHouseNote": "2026-11-14 08:00–13:00 实体开放日，已结束；官方未公布具体活动。",
+      "snapshotDelta": "本地快照与 2026-11-30 MOE 页面一致。",
+      "verdict": "CCA 覆盖确实宽（18 项、戏剧 + 科技类双命中，26 分钟公交），但 PG3 2024 10–17、2025 11–18，AL 18 连续两年压线；没有 Computing、没有机器人，DSA 也没有 STEM。放第 3 等于第三个位置仍是踩线校。"
+    },
+    "Punggol Secondary School": {
+      "familyRank": 4,
+      "code": "3070",
+      "address": "51 Edgefield Plains, S828870",
+      "cop": [
+        { "year": 2023, "min": 14, "max": 20, "status": "ok", "sourceId": "copHistory" },
+        { "year": 2024, "min": 13, "max": 19, "status": "ok", "sourceId": "moePunggol" },
+        { "year": 2025, "min": 13, "max": 19, "status": "ok", "sourceId": "moePunggol" }
+      ],
+      "subjectNote": "6/7 命中；Mobile Robotics 是全岛 ≤20 校列出的稀缺科目，但它是「科目」不是机器人社团；Computing 仍只有 G1。",
+      "ccaNote": "MOE 当前 20 项，含 English Language, Drama and Debating 与 Indian Language, Drama and Debating（戏剧命中）；没有 Robotics 社团。",
+      "programmeNote": "ALP STEM – Sustainability（Environmental Sustainability）；LLP Community Youth Leadership。",
+      "expansionNote": "未见 2027 S1 扩招计划或逐校学额公告；开放日时间至今 TBC。",
+      "openHouseNote": "2026-11-14 实体开放日，MOE 原文只写「Timing TBC」，时间未公布。",
+      "snapshotDelta": "本地快照与 2026-11-30 MOE 页面一致。",
+      "verdict": "21 分钟公交 + 戏剧 + 稀缺 Mobile Robotics 科目，第 4 位偏后；余量只有 +1，属于「能冲但有风险」，不是兜底。"
+    },
+    "Naval Base Secondary School": {
+      "familyRank": 5,
+      "code": "3214",
+      "address": "901 Yishun Ring Road, S768689",
+      "cop": [
+        { "year": 2023, "min": 13, "max": 19, "status": "ok", "sourceId": "copHistory" },
+        { "year": 2024, "min": 13, "max": 18, "status": "ok", "sourceId": "moeNavalBase" },
+        { "year": 2025, "min": 13, "max": 19, "status": "ok", "sourceId": "moeNavalBase" }
+      ],
+      "subjectNote": "6/7 命中；Computing 只有 Computer Applications（G1）。",
+      "ccaNote": "MOE 当前页面含 English Drama 与 Infocomm Technology (Media Production)：前者是戏剧命中，后者被兴趣模型归为「AI/科技」归类，不是名为 AI 的社团。",
+      "programmeNote": "MOE Enhanced Art Programme (EAP) 九校之一；EAP 是高二起的 2 年课程，必须在中二通过校内选拔，S1 填报不构成 EAP 录取。ALP in Art、LLP Character Education through Sports。",
+      "expansionNote": "未见 2027 S1 扩招计划或逐校学额公告；EAP 是课程项目，不是扩招。",
+      "openHouseNote": "项目开放日数据未收录该校；MOE Schoolbag 汇总中未见可核实场次，不替学校编。",
+      "snapshotDelta": "本地快照与当前 MOE 页面在 COP / 科目上一致。",
+      "verdict": "艺术强项是真的，但它不在孩子的 7 项学术兴趣里；30 分钟、余量 +1、综合分 70（六校最低），放第 5 只是「比 Springfield 更晚被看到」，并没有承担兜底角色。"
+    },
+    "Springfield Secondary School": {
+      "familyRank": 6,
+      "code": "3053",
+      "address": "30 Tampines Avenue 8, S529593",
+      "cop": [
+        { "year": 2023, "min": 11, "max": 22, "status": "ok", "sourceId": "copHistory" },
+        { "year": 2024, "min": 11, "max": 22, "status": "ok", "sourceId": "moeSpringfield" },
+        { "year": 2025, "min": 10, "max": 22, "status": "ok", "sourceId": "moeSpringfield" }
+      ],
+      "subjectNote": "7/7 命中，且明确列 Computing；2025 PG3 10–22，AL 18 的余量 +4，是六校里最厚的一档。",
+      "ccaNote": "MOE 当前页面 13 项，含 English Drama（戏剧命中），但没有 Robotics / AI 类社团 / Swimming / Cooking；本地 11-08 快照未登记 English Drama，文字判断以当前 MOE 为准。",
+      "programmeNote": "ALP STEM – Health and Food Science；LLP Community Youth Leadership（GEARing Springfielders for Success）。2026 DSA 四项含 STEM。",
+      "expansionNote": "未见 2027 S1 扩招计划。2025 PG1 区间带 *，但 PG3 没有；只能说低位段未招满，不能推断 PG3 门槛会降。",
+      "openHouseNote": "项目开放日数据未收录该校；不编造场次。",
+      "snapshotDelta": "11-08 快照 CCA 缺 English Drama；11-30 MOE 当前页有，已按当前页面在文字层补记，评分仍按快照未重跑。",
+      "verdict": "六校里唯一的真兜底：7/7 + Computing、余量 +4，当前 MOE 页面也有 English Drama。代价是 32 分钟公交、没有机器人 / 游泳 / 烹饪社团；放第 6 意味着前面五所只要有学额，派位就不会看到它。"
+    }
+  },
+  "swapIn": {
+    "Hougang Secondary School": {
+      "code": "3046",
+      "address": "2 Hougang Street 93, S534256",
+      "cop": [
+        { "year": 2023, "min": 16, "max": 22, "status": "ok", "sourceId": "copHistory" },
+        { "year": 2024, "min": 14, "max": 20, "status": "ok", "sourceId": "moeHougang" },
+        { "year": 2025, "min": 14, "max": 20, "status": "ok", "sourceId": "moeHougang" }
+      ],
+      "subjectNote": "7/7 命中，且明确列 Computing；仍需向学校确认 PG3 学生能否选。",
+      "ccaNote": "MOE 当前登记含 Speech and Drama，2026 DSA 也有 English Drama；戏剧命中扎实。",
+      "programmeNote": "ALP STEM（HS Innovates, For Life!）；LLP Community Youth Leadership。",
+      "expansionNote": "未见 2027 S1 扩招计划或逐校学额公告。",
+      "verdict": "科目匹配最强（7/7 + Computing）、余量 +2、戏剧社团明确；用它替换 North Vista，等于用「明确 Computing + 2 分缓冲」换掉「18 项 CCA + 26 分钟通勤」。"
+    },
+    "Junyuan Secondary School": {
+      "code": "3608",
+      "address": "11 Tampines Street 84, S528933",
+      "cop": [
+        { "year": 2023, "min": 14, "max": 22, "status": "ok", "sourceId": "copHistory", "grade": "B" },
+        { "year": 2024, "min": 13, "max": 22, "status": "ok", "sourceId": "moeJunyuan" },
+        { "year": 2025, "min": 14, "max": 21, "status": "ok", "sourceId": "moeJunyuan" }
+      ],
+      "subjectNote": "6/7 命中；Nutrition and Food Science 明确列出；Computing 只有 G1。",
+      "ccaNote": "MOE 当前页面含 English Drama、Infocomm Technology (Computing) 与 Infocomm Technology (Media Production)：戏剧与科技类都能接住。",
+      "programmeNote": "ALP STEM – Health and Food Science；LLP Community Youth Leadership。",
+      "expansionNote": "未见 2027 S1 扩招计划或逐校学额公告。",
+      "verdict": "主池里综合分最高（79）、余量 +3，ALP 正对 Food Science；用它与 Springfield 搭成「双缓冲」，比 Naval Base 的 +1 + EAP（中二选拔）更适合当稳位。"
+    }
+  },
+  "alternativeOrders": {
+    "B": {
+      "name": "方案 B · 六校不换，按真实偏好与缓冲重排",
+      "order": [
+        "Outram Secondary School",
+        "Compassvale Secondary School",
+        "Punggol Secondary School",
+        "North Vista Secondary School",
+        "Springfield Secondary School",
+        "Naval Base Secondary School"
+      ],
+      "rationale": "保留截图六校，只改顺序。Outram 留第 1：它余量 -1，放第 1 是「免费的梦想彩票」——若当年 COP 松到 18 就进，没进则照常看第 2 志愿，不会伤害后续。Compassvale 第 2 是现实首选；Punggol（稀缺 Mobile Robotics 科目 + 21 分钟 + 余量 +1）提到第 3，先于 North Vista（余量 0、无 Computing / 机器人）；Springfield（+4、7/7 + Computing）提到第 5，先于 Naval Base（+1、综合 70、EAP 中二校内选拔）。",
+      "tradeoff": "North Vista 从第 3 退到第 4，Naval Base 从第 5 退到第 6；若家庭更看重 18 项 CCA 或 EAP，保留截图顺序也说得通。换来的是：两个 +1/0 的边际位后面多了一个真正 +4 的缓冲位。"
+    },
+    "C": {
+      "name": "方案 C · 换两校，补成三个缓冲位",
+      "order": [
+        "Outram Secondary School",
+        "Compassvale Secondary School",
+        "Punggol Secondary School",
+        "Hougang Secondary School",
+        "Springfield Secondary School",
+        "Junyuan Secondary School"
+      ],
+      "rationale": "把 North Vista（余量 0、无 Computing）换成 Hougang（7/7 + 明确 Computing、余量 +2、戏剧社团），把 Naval Base（+1、EAP 不在兴趣清单）换成 Junyuan（+3、Food Science ALP、戏剧 + 资讯科技）。六个位置里余量 ≥2 的从截图的 1 所变成 3 所（Hougang +2、Springfield +4、Junyuan +3），符合 SEAB「2–3 所较宽松学校」的建议；Outram 仍留第 1 当梦想彩票位。",
+      "tradeoff": "失去 North Vista 的 18 项 CCA 与 26 分钟通勤，以及 Naval Base 的 EAP 艺术路径；换来的是明确 Computing 和三档缓冲。若「科技社团 + 短通勤」是硬需求，就留在方案 B。"
+    }
+  },
+  "comparison": {
+    "previousReport": "abcd2-reverse-v2-s1-choice-2026.html（2026-11-26）",
+    "previousOrder": ["Compassvale", "North Vista", "Punggol", "Naval Base", "Junyuan", "Hougang"],
+    "currentOrder": ["Outram", "Compassvale", "North Vista", "Punggol", "Naval Base", "Springfield"],
+    "previousRecommendation": "上一版建议：不换校选 B（Hougang 提到第 2、North Vista 退第 4），愿意换校选 C（North Vista 换 Springfield）。",
+    "rowLabels": ["第 1 志愿", "第 2 志愿", "第 3 志愿", "第 4 志愿", "第 5 志愿", "第 6 志愿"],
+    "rows": [
+      ["1 · 梦想彩票", "Compassvale（0）", "Outram（-1）", "Outram（-1）", "Outram（-1）"],
+      ["2 · 现实首选", "North Vista（0）", "Compassvale（0）", "Compassvale（0）", "Compassvale（0）"],
+      ["3 · 可冲", "Punggol（+1）", "North Vista（0）", "Punggol（+1）", "Punggol（+1）"],
+      ["4 · 可冲", "Naval Base（+1）", "Punggol（+1）", "North Vista（0）", "Hougang（+2）"],
+      ["5 · 较稳", "Junyuan（+3）", "Junyuan（+3）", "Springfield（+4）", "Springfield（+4）"],
+      ["6 · 兜底", "Hougang（+2）", "Hougang（+2）", "Naval Base（+1）", "Junyuan（+3）"]
+    ],
+    "heads": ["志愿位 / 档", "v2 家长名单", "v3 截图名单", "v3 方案 B", "v3 方案 C"],
+    "verdict": "截图比 v2 多了一个真兜底（Springfield +4），但也把 Outram 这个 -1 位放回第 1，并移走了 v2 里两个 ≥2 的稳位（Junyuan +3、Hougang +2）。净效果：余量 ≥2 的学校从 2 所降到 1 所，头部仍是三所 0/-1 的踩线校。Outram 放第 1 本身不伤后续（MOE 先看第 1，进不去才看第 2），问题在于整张表只有 Springfield 一所真正宽松。若不换校，选 B；愿意把 CCA 广度换成 Computing 与缓冲，选 C。",
+    "correction": "v2 把 Outram 称作「必输彩票位」并据此换掉，这句话需要修正：余量 -1 的学校放第 1，进不去就自然顺延到第 2 志愿，成本为零；真正的风险不是它在第 1，而是整张表 ≥2 余量的学校太少。反过来，把稳校放到梦想校前面会改变结果——MOE 第 1 志愿有学额就直接派入，后面的志愿不会再被看到。"
+  },
+  "sources": [
+    { "id": "seab2026", "title": "SEAB《Release of 2026 PSLE Results》(2026-11-24)", "url": "https://www.seab.gov.sg/newsroom/release-of-2026-psle-results", "grade": "A", "usedFor": "40,906 人应考 / 98.5% 适合升读 / 141 校 / 填报 11-24 至 11-30 / 放榜 12-18 / 2–3 个较宽松志愿建议" },
+    { "id": "moeS1", "title": "MOE S1 Posting — Submit school choices", "url": "https://moe.gov.sg/secondary/s1-posting/school-choices", "grade": "A", "usedFor": "志愿填报时间 / 最多 6 志愿 / DSA 录取者不再参加 S1" },
+    { "id": "moeHowPosting", "title": "MOE《How S1 Posting works》官方派位图（2026 版）", "url": "https://www.moe.gov.sg/secondary/s1-posting/how-to-choose/how-posting-works", "grade": "A", "usedFor": "第 1 志愿先审、其后依次；同分 tie-breaker 公民 > 志愿顺序 > 抽签" },
+    { "id": "moeShortlist", "title": "MOE S1 Posting — Shortlist schools", "url": "https://moe.gov.sg/secondary/s1-posting/how-to-choose/shortlisting-schools", "grade": "A", "usedFor": "往年 COP 只作参考 / 达到 COP 不等于录取" },
+    { "id": "moeTieBreaker", "title": "MOE S1 Posting — How to choose schools", "url": "https://moe.gov.sg/secondary/s1-posting/how-to-choose", "grade": "A", "usedFor": "tie-breaker 顺序 / 附属 20% 规则" },
+    { "id": "moeRangeExplain", "title": "MOE《Understand PSLE score ranges》", "url": "https://www.moe.gov.sg/secondary/s1-posting/how-to-choose/understand-psle-score-ranges", "grade": "A", "usedFor": "区间 = 上一年首位与末位录取学生的分数；COP 是右端；±1 常见、±2–3 可能" },
+    { "id": "moeOutram", "title": "MOE SchoolFinder — Outram Secondary School", "url": "https://moe.gov.sg/schoolfinder/schooldetail?schoolname=outram-secondary-school", "grade": "A", "usedFor": "2025 PG3 9–17 / 迁至 Anchorvale / 科目 / 13 项 CCA / 9 项 DSA / ALP / LLP" },
+    { "id": "moeCompassvale", "title": "MOE SchoolFinder — Compassvale Secondary School", "url": "https://moe.gov.sg/schoolfinder/schooldetail?schoolname=compassvale-secondary-school", "grade": "A", "usedFor": "2024/2025 PG3 14–18 / 科目 / 18 项 CCA / DSA / ALP / LLP" },
+    { "id": "moeNorthVista", "title": "MOE SchoolFinder — North Vista Secondary School", "url": "https://moe.gov.sg/schoolfinder/schooldetail?schoolname=north-vista-secondary-school", "grade": "A", "usedFor": "2024 PG3 10–17、2025 PG3 11–18 / 科目 / 18 项 CCA / DSA / ALP / LLP" },
+    { "id": "moePunggol", "title": "MOE SchoolFinder — Punggol Secondary School", "url": "https://moe.gov.sg/schoolfinder/schooldetail?schoolname=punggol-secondary-school", "grade": "A", "usedFor": "2024/2025 PG3 13–19 / Mobile Robotics / 20 项 CCA / DSA / ALP / LLP" },
+    { "id": "moeNavalBase", "title": "MOE SchoolFinder — Naval Base Secondary School", "url": "https://moe.gov.sg/schoolfinder/schooldetail?schoolname=naval-base-secondary-school", "grade": "A", "usedFor": "2024 PG3 13–18、2025 PG3 13–19 / EAP / 科目 / CCA" },
+    { "id": "moeSpringfield", "title": "MOE SchoolFinder — Springfield Secondary School", "url": "https://moe.gov.sg/schoolfinder/schooldetail?schoolname=springfield-secondary-school", "grade": "A", "usedFor": "2024 PG3 11–22、2025 PG3 10–22 / Computing / English Drama / PG1 星号" },
+    { "id": "moeHougang", "title": "MOE SchoolFinder — Hougang Secondary School", "url": "https://moe.gov.sg/schoolfinder/schooldetail?schoolname=hougang-secondary-school", "grade": "A", "usedFor": "2024/2025 PG3 14–20 / Computing / Speech and Drama / ALP / LLP" },
+    { "id": "moeJunyuan", "title": "MOE SchoolFinder — Junyuan Secondary School", "url": "https://moe.gov.sg/schoolfinder/schooldetail?schoolname=junyuan-secondary-school", "grade": "A", "usedFor": "2024 PG3 13–22、2025 PG3 14–21 / English Drama + IT 社团 / Food Science ALP" },
+    { "id": "copHistory", "title": "项目数据 data/cop-history.json（Wayback + 页面年份标签校验）", "url": "data/cop-history.json", "grade": "A/B", "usedFor": "2023 COP 六校；Outram 2024 无 S1 派位存档" },
+    { "id": "cohortPage", "title": "项目数据 data/psle-cohort.json / docs/cohort.html", "url": "cohort.html", "grade": "A/B", "usedFor": "2022–2026 考生数、龙年案例、全市学额均值、逐校学额不公开" },
+    { "id": "openhouse", "title": "项目数据 data/school-openhouses.json（源自 MOE Schoolbag 官方汇总）", "url": "openhouse.html", "grade": "A/B", "usedFor": "六校开放日日期时间与已知缺口" }
+  ]
+}

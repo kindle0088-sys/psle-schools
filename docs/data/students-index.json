@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-26T08:44:19.772Z",
+ "generatedAt": "2026-12-01T04:13:36.073Z",
  "defaultId": "abc1",
  "activeId": "abc1",
  "students": [
@@ -12,7 +12,7 @@
    "maxCommuteMin": 45,
    "commuteMode": "fastest",
    "planSlug": "abc1-s1-choice-2026-v2",
-   "updatedAt": "2026-11-26T08:43:48.698Z",
+   "updatedAt": "2026-12-01T04:13:34.142Z",
    "plan": {
     "picks": [
      {
@@ -52,7 +52,7 @@
      "v2"
     ],
     "report": "reports/abc1-s1-choice-2026-v2.html",
-    "generatedAt": "2026-11-26T08:43:48.698Z"
+    "generatedAt": "2026-12-01T04:13:34.143Z"
    }
   },
   {
@@ -64,7 +64,7 @@
    "maxCommuteMin": 45,
    "commuteMode": "fastest",
    "planSlug": "abc2-s1-choice-2026",
-   "updatedAt": "2026-11-26T08:43:48.848Z",
+   "updatedAt": "2026-12-01T04:13:34.308Z",
    "plan": {
     "picks": [
      {
@@ -104,7 +104,7 @@
      "plan"
     ],
     "report": "reports/abc2-s1-choice-2026.html",
-    "generatedAt": "2026-11-26T08:43:48.848Z"
+    "generatedAt": "2026-12-01T04:13:34.308Z"
    }
   },
   {
@@ -116,7 +116,7 @@
    "maxCommuteMin": 40,
    "commuteMode": "walk",
    "planSlug": "abc3-s1-choice-2026",
-   "updatedAt": "2026-11-26T08:43:49.058Z",
+   "updatedAt": "2026-12-01T04:13:34.485Z",
    "plan": {
     "picks": [
      {
@@ -156,7 +156,7 @@
      "plan"
     ],
     "report": "reports/abc3-s1-choice-2026.html",
-    "generatedAt": "2026-11-26T08:43:49.059Z"
+    "generatedAt": "2026-12-01T04:13:34.485Z"
    }
   },
   {
@@ -168,7 +168,7 @@
    "maxCommuteMin": 60,
    "commuteMode": "fastest",
    "planSlug": "abc4-s1-choice-2026",
-   "updatedAt": "2026-11-26T08:43:49.260Z",
+   "updatedAt": "2026-12-01T04:13:34.703Z",
    "plan": {
     "picks": [
      {
@@ -208,7 +208,7 @@
      "plan"
     ],
     "report": "reports/abc4-s1-choice-2026.html",
-    "generatedAt": "2026-11-26T08:43:49.260Z"
+    "generatedAt": "2026-12-01T04:13:34.704Z"
    }
   },
   {
@@ -220,7 +220,7 @@
    "maxCommuteMin": 40,
    "commuteMode": "walk",
    "planSlug": "abc5-s1-choice-2026",
-   "updatedAt": "2026-11-26T08:43:49.461Z",
+   "updatedAt": "2026-12-01T04:13:34.902Z",
    "plan": {
     "picks": [
      {
@@ -260,7 +260,7 @@
      "plan"
     ],
     "report": "reports/abc5-s1-choice-2026.html",
-    "generatedAt": "2026-11-26T08:43:49.461Z"
+    "generatedAt": "2026-12-01T04:13:34.902Z"
    }
   },
   {
@@ -272,7 +272,7 @@
    "maxCommuteMin": 40,
    "commuteMode": "fastest",
    "planSlug": "abc6-s1-choice-2026",
-   "updatedAt": "2026-11-26T08:43:49.649Z",
+   "updatedAt": "2026-12-01T04:13:35.097Z",
    "plan": {
     "picks": [
      {
@@ -312,7 +312,7 @@
      "plan"
     ],
     "report": "reports/abc6-s1-choice-2026.html",
-    "generatedAt": "2026-11-26T08:43:49.649Z"
+    "generatedAt": "2026-12-01T04:13:35.098Z"
    }
   },
   {
@@ -324,7 +324,7 @@
    "maxCommuteMin": 60,
    "commuteMode": "bus",
    "planSlug": "abcd1-s1-choice-2026",
-   "updatedAt": "2026-11-26T08:43:49.830Z",
+   "updatedAt": "2026-12-01T04:13:35.281Z",
    "plan": {
     "picks": [
      {
@@ -364,7 +364,7 @@
      "plan"
     ],
     "report": "reports/abcd1-s1-choice-2026.html",
-    "generatedAt": "2026-11-26T08:43:49.830Z"
+    "generatedAt": "2026-12-01T04:13:35.282Z"
    }
   },
   {
@@ -376,7 +376,7 @@
    "maxCommuteMin": 60,
    "commuteMode": "bus",
    "planSlug": "abcd2-s1-choice-2026",
-   "updatedAt": "2026-11-26T08:43:50.435Z",
+   "updatedAt": "2026-12-01T04:13:36.068Z",
    "plan": {
     "picks": [
      {
@@ -416,7 +416,7 @@
      "plan"
     ],
     "report": "reports/abcd2-s1-choice-2026.html",
-    "generatedAt": "2026-11-26T08:43:50.435Z"
+    "generatedAt": "2026-12-01T04:13:36.069Z"
    }
   },
   {
@@ -428,7 +428,7 @@
    "maxCommuteMin": 60,
    "commuteMode": "bus",
    "planSlug": "abcd2-reverse-s1-choice-2026",
-   "updatedAt": "2026-11-26T08:43:50.232Z",
+   "updatedAt": "2026-12-01T04:13:35.857Z",
    "plan": {
     "picks": [
      {
@@ -468,7 +468,7 @@
      "plan"
     ],
     "report": "reports/abcd2-reverse-s1-choice-2026.html",
-    "generatedAt": "2026-11-26T08:43:50.232Z"
+    "generatedAt": "2026-12-01T04:13:35.858Z"
    }
   },
   {
@@ -480,7 +480,7 @@
    "maxCommuteMin": 60,
    "commuteMode": "bus",
    "planSlug": "abcd2-reverse-v2-s1-choice-2026",
-   "updatedAt": "2026-11-26T08:44:19.768Z",
+   "updatedAt": "2026-12-01T04:13:35.469Z",
    "plan": {
     "picks": [
      {
@@ -520,7 +520,59 @@
      "plan"
     ],
     "report": "reports/abcd2-reverse-v2-s1-choice-2026.html",
-    "generatedAt": "2026-11-26T08:44:19.768Z"
+    "generatedAt": "2026-12-01T04:13:35.469Z"
+   }
+  },
+  {
+   "id": "abcd2-reverse-v3",
+   "label": "abcd2-reverse-v3",
+   "al": 18,
+   "pgShort": "PG3",
+   "postal": "828765",
+   "maxCommuteMin": 60,
+   "commuteMode": "bus",
+   "planSlug": "abcd2-reverse-v3-s1-choice-2026",
+   "updatedAt": "2026-12-01T04:13:35.658Z",
+   "plan": {
+    "picks": [
+     {
+      "slot": 1,
+      "name": "Outram Secondary School",
+      "tier": "冲刺"
+     },
+     {
+      "slot": 2,
+      "name": "Compassvale Secondary School",
+      "tier": "冲刺"
+     },
+     {
+      "slot": 3,
+      "name": "North Vista Secondary School",
+      "tier": "冲刺"
+     },
+     {
+      "slot": 4,
+      "name": "Punggol Secondary School",
+      "tier": "冲刺"
+     },
+     {
+      "slot": 5,
+      "name": "Naval Base Secondary School",
+      "tier": "冲刺"
+     },
+     {
+      "slot": 6,
+      "name": "Springfield Secondary School",
+      "tier": "匹配"
+     }
+    ],
+    "poolMixed": 18,
+    "withinCommuteReachable": 19,
+    "kinds": [
+     "plan"
+    ],
+    "report": "reports/abcd2-reverse-v3-s1-choice-2026.html",
+    "generatedAt": "2026-12-01T04:13:35.658Z"
    }
   }
  ]
